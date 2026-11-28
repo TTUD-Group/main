@@ -46,7 +46,7 @@ Hệ thống được thiết kế theo mô hình **3 lớp (3-Tier Modular Arch
 
 ### Sơ đồ kiến trúc tổng thể
 
-images/anh_tsp.png
+![Sơ đồ kiến trúc tổng thể](images/anh_tsp.png)
 
 ### Luồng xử lý dữ liệu (Data Flow)
 
